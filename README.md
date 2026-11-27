@@ -234,14 +234,6 @@ These helpers support evaluation against manually labelled query/relevance examp
 - The prototype should be extended with automated tests, stronger input validation, authentication/authorization, observability, and deployment hardening before any real-world use.
 - Retrieval and generation quality should be benchmarked on a representative, manually labelled evaluation set, with latency and failure handling measured explicitly.
 
-## 👥 Team Project and Contributions
-
-Nexora was developed as a team hackathon project. Contributions should be described according to each member's actual work.
-
-My focus included the **document ingestion and RAG workflow**—PDF processing, chunking, embeddings, hybrid retrieval, rank fusion, and reranking.
-
-The repository also contains the wider application, including customer segmentation, policy checks, API endpoints, and dashboard components.
-
 ## 📜 Disclaimer
 
 Nexora is an educational hackathon prototype. It is not affiliated with a real bank and must not be used to make financial, credit, eligibility, compliance, or customer-contact decisions.
